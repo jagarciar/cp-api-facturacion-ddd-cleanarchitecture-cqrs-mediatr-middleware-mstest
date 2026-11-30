@@ -1,0 +1,14 @@
+@TaskManagement.API_HostAddress = http://localhost:5171/api
+
+### Consultar todas las tareas
+GET {{TaskManagement.API_HostAddress}}/tasks/
+Accept: application/json
+
+### Crear una tarea
+POST {{TaskManagement.API_HostAddress}}/tasks/
+Content-Type: application/json
+
+{
+  "title": "Nueva tarea",
+  "description": "Descripción de la nueva tarea"
+}
